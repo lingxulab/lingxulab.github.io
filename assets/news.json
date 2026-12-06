@@ -1,0 +1,29 @@
+[
+  {
+    "year": 2026,
+    "type": "news",
+    "title": "Welcome Leyi Xie to join the Ling Xu Lab",
+    "description": " Leyi received her MS degree from John Hopkins University. She is a Skaggs Graduate Student at Scripps Research. Welcome Leyi!",
+    "date": "11,10,2026",
+    "event_title": "",
+    "image": ""
+  },
+  {
+    "year": 2026,
+    "type": "news",
+    "title": "Welcome Lin Ru to join the Ling Xu Lab",
+    "description": " Lin received her MS degree in Biomedical/Medical Engineering from The University of Tokyo. She is interested in studying the structure and function of disease-related RNA and the development of small molecules targeting RNA. She is joining the Xu Lab as a Research Assistant. Welcome Lin!",
+    "date": "07,10,2026",
+    "event_title": "",
+    "image": ""
+  },
+  {
+    "year": 2026,
+    "type": "news",
+    "title": "Hellow World!",
+    "description": " The Xu Lab officially opens since July 10, 2026",
+    "date": "07,10,2026",
+    "event_title": "Motivated students, postdocs and research interns who love science are welcome to join our team. Please contact Dr. Xu for details on open positions.",
+    "image": "Einstein.jpg"
+  }
+]

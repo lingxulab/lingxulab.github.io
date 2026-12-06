@@ -32,11 +32,21 @@ function loadHighlights(path) {
             <p style="font-size:1.39rem; font-weight:700; line-height:1.5; margin:0;">
               <strong>${item.name}</strong>
             </p>
-            <hr class="name-line">
-            <p>${item.position}</p>
+            <p>${item.position}<br>${item.education}</p>
             <p>${linkify(item.description).replace(/\n/g, '<br>')}</p>
           </div>
         `;
+        /*div.innerHTML = `
+          ${imageHTML}
+          <div class="news-text">
+            <p style="font-size:1.39rem; font-weight:700; line-height:1.5; margin:0;">
+              <strong>${item.name}</strong>
+            </p>
+            <hr class="name-line">
+            <p>${item.position}<br>${item.education}</p>
+            <p>${linkify(item.description).replace(/\n/g, '<br>')}</p>
+          </div>
+        `;*/
         container.appendChild(div);
        /*<p>
           <hr class="member-line">

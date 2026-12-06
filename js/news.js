@@ -23,7 +23,7 @@ function loadHighlights(path) {
         div.className = "news-item";
   
         const imageHTML = item.image
-          ? `<img src="assets/highlights/${item.image}" alt="${item.title}" class="news-image" loading="lazy" decoding="async" />`
+          ? `<img src="assets/news/${item.image}" alt="${item.title}" class="news-image" loading="lazy" decoding="async" />`
           : "";
   
         let meta = "";
@@ -33,7 +33,7 @@ function loadHighlights(path) {
           worktitle = `Our work is published in <em>${linkify(item.journal)}</em>!`;
         } 
         else {
-          meta = `<p><em>${item.event_title}</em></p>`;
+          meta = item.event_title ? `<em>${item.event_title}</em>` : "";
           worktitle = `${item.title}`;
         }
 
@@ -48,11 +48,11 @@ function loadHighlights(path) {
           <div class="news-text">
             <p><strong>${dateStr} — ${worktitle}</strong></p>
             <p>${linkify(item.description)}</p>
-            <p>${meta} ${link}</p>
+            ${meta || link ? `<p>${meta} ${link}</p>` : ""}
           </div>
         `;
         container.appendChild(div);
       });
     });
 }
-loadHighlights("assets/highlights.json")
+loadHighlights("assets/news.json")
