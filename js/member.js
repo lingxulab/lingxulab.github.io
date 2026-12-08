@@ -29,11 +29,11 @@ function loadHighlights(path) {
         div.innerHTML = `
           ${imageHTML}
           <div class="news-text">
-            <p style="font-size:1.39rem; font-weight:700; line-height:1.5; margin:0;">
+            <p style="font-size:1rem; font-weight:700; line-height:1.5; margin:0;">
               <strong>${item.name}</strong>
             </p>
-            <p>${item.position}<br>${item.education}</p>
-            <p>${linkify(item.description).replace(/\n/g, '<br>')}</p>
+            <p class="member-education">${item.position}<br>${item.education}</p>
+            <p class="member-description">${linkify(item.description).replace(/\n/g, '<br>')}</p>
           </div>
         `;
         /*div.innerHTML = `

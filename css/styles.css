@@ -343,6 +343,13 @@ a {
   font-size: 1rem;
   margin-bottom: 1rem;
 }
+.members-section .member-education {
+  font-size: 0.88rem;
+}
+.members-section .member-description {
+  font-size: 0.88rem;
+  font-family: 'Cormorant Garamond', serif;
+}
 /* Layout for the list of highlights */
 .news-list {
   display: flex;

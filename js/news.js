@@ -47,7 +47,7 @@ function loadHighlights(path) {
           ${imageHTML}
           <div class="news-text">
             <p><strong>${dateStr} — ${worktitle}</strong></p>
-            <p>${linkify(item.description)}</p>
+            <p class="news-description">${linkify(item.description)}</p>
             ${meta || link ? `<p>${meta} ${link}</p>` : ""}
           </div>
         `;
