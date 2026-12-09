@@ -56,6 +56,7 @@ h3 {
 }
 p {
   margin-top: 0;
+  margin-bottom: 0.2em;
 }
 a {
   color: var(--accent-dark);
@@ -65,11 +66,12 @@ a {
   background: rgba(255, 255, 255, 0.16);
   border-bottom: 1px solid rgba(255, 255, 255, 0.12);
   backdrop-filter: blur(3px);
-  padding: 0.8rem 0;
+  padding: 0.3rem 0;
 }
 .nav-container {
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
+  gap: 2rem;
   align-items: center;
   max-width: 960px;
   margin: 0 auto;
@@ -117,11 +119,18 @@ a {
   transform: scaleX(1);
 }
 .logo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  white-space: nowrap;
   font-family: 'Source Serif Pro', serif;
   font-size: 1.68rem;
   font-weight: 600;
   color: var(--ink);
   text-decoration: none;
+}
+.logo img {
+  display: block;
 }
 .home-section {
   max-width: 960px;
@@ -148,7 +157,7 @@ a {
 }
 .hero-kicker {
   color: var(--accent-dark);
-  font-size: 1.66rem;
+  font-size: 1.36rem;
   font-weight: 700;
   letter-spacing: 0.08em;
   margin-bottom: 3.1rem;
@@ -347,8 +356,8 @@ a {
   font-size: 0.88rem;
 }
 .members-section .member-description {
-  font-size: 0.88rem;
-  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.8rem;
+  /*font-family: 'Cormorant Garamond', serif;*/
 }
 /* Layout for the list of highlights */
 .news-list {

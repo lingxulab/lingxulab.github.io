@@ -11,10 +11,22 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Source+Serif+Pro:wght@600&display=swap" rel="stylesheet">
 </head>
 <body>
+  <svg width="0" height="0" aria-hidden="true" style="position: absolute;">
+    <defs>
+      <filter id="plum-logo" color-interpolation-filters="sRGB">
+        <feColorMatrix type="matrix" values="0.7 0 0 0 0.03647058823529412
+          -0.37333333333333335 1 0 0 0.04538562091503268
+          -0.26 0 1 0 0.031607843137254905
+          0 0 0 1 0" />
+      </filter>
+    </defs>
+  </svg>
   <header>
     <nav class="navbar">
       <div class="nav-container">
-        <a href="index.html" class="logo"><img src="assets/logo/logo1.jpg" alt="" width="36" height="36" style="object-fit: contain; border-radius: 50%; vertical-align: middle; margin-right: 0.5rem;" />Ling Xu Lab</a>
+        <a href="index.html" class="logo">
+        <img src="assets/logo/logo.png" alt="The Xu Lab" width="100" height="50" style="object-fit: contain; vertical-align: middle; filter: url(#plum-logo);" />
+        </a>
         <ul class="nav-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="research.html" aria-current="page">Research</a></li>
