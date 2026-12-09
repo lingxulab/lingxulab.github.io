@@ -11,6 +11,7 @@ html, body {
   --accent-dark: #164f42;
 }
 html {
+  scrollbar-gutter: stable both-edges;
   background-color: #f4f6f2;
   background-image: linear-gradient(rgba(247, 249, 245, 0.42), rgba(247, 249, 245, 0.68)), url('../assets/images/Background.jpg');
   background-position: center;
@@ -71,7 +72,7 @@ a {
 .nav-container {
   display: flex;
   justify-content: center;
-  gap: 2rem;
+  gap: 3rem;
   align-items: center;
   max-width: 960px;
   margin: 0 auto;
